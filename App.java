@@ -9,6 +9,9 @@ public class App {
  Professor p = new Professor(nome,experiencia);
  System.out.println(p.toString());
  System.out.println("Categoria: "+p.classifica());
+
+
+ //comentario 3
  // Comentário Guilherme
  }
 }
